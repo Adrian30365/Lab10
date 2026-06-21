@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="UTF-8"><title>Rejestracja na szkolenie</title></head>
+<body style="font-family: Arial; max-width: 600px; margin: 30px auto;">
+    <h1>Rejestracja na szkolenie</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Wyślij zgłoszenie</button>
+    </form>
+</body>
+</html>

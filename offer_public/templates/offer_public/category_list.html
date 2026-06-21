@@ -1,0 +1,14 @@
+{% extends 'offer_public/base.html' %}
+{% block title %}Kategorie{% endblock %}
+{% block content %}
+    <h2>Kategorie</h2>
+    {% if categories %}
+        <ul>
+        {% for c in categories %}
+            <li><a href="{% url 'offer_public:course_list' c.id %}">{{ c.name }}</a></li>
+        {% endfor %}
+        </ul>
+    {% else %}
+        <p>Brak opublikowanych kategorii.</p>
+    {% endif %}
+{% endblock %}

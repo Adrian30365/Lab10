@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Szkolenia{% endblock %}</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; padding: 0 15px; }
+        a { color: #2563eb; text-decoration: none; }
+        .card { border: 1px solid #ddd; border-radius: 8px; padding: 15px; margin: 10px 0; }
+        .price { font-weight: bold; color: #16a34a; }
+    </style>
+</head>
+<body>
+    <h1>Oferta szkoleń</h1>
+    {% block content %}{% endblock %}
+</body>
+</html>

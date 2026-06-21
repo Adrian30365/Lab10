@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="UTF-8"><title>Lista kategorii</title></head>
+<body style="font-family: Arial; max-width: 700px; margin: 30px auto;">
+    <h1>Lista kategorii</h1>
+    <p><a href="{% url 'offer_panel:dashboard' %}">&larr; Panel</a></p>
+    <table border="1" cellpadding="6" cellspacing="0">
+        <tr><th>Nazwa</th><th>Nadrzędna</th><th>Kolejność</th><th>Publikuj</th></tr>
+        {% for c in categories %}
+        <tr>
+            <td>{{ c.name }}</td>
+            <td>{{ c.parent.name|default:"—" }}</td>
+            <td>{{ c.order }}</td>
+            <td>{{ c.publish|yesno:"tak,nie" }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

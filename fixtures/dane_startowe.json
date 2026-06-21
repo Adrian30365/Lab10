@@ -1,0 +1,15 @@
+[
+  {"model": "offer_public.category", "pk": 1, "fields": {"publish": true, "order": 1, "parent": null, "name": "Zarządzanie oświatą"}},
+  {"model": "offer_public.category", "pk": 2, "fields": {"publish": true, "order": 2, "parent": null, "name": "Edukacja informatyczna i techniczna"}},
+  {"model": "offer_public.category", "pk": 3, "fields": {"publish": true, "order": 3, "parent": null, "name": "Psychoedukacja i wychowanie"}},
+
+  {"model": "offer_public.course", "pk": 1, "fields": {"category": 2, "publish": true, "order": 1, "hours": 16, "number": "INF/01", "price": "450.00", "title": "Python dla nauczycieli", "description": "Wprowadzenie do programowania w Pythonie."}},
+  {"model": "offer_public.course", "pk": 2, "fields": {"category": 2, "publish": true, "order": 2, "hours": 24, "number": "INF/02", "price": "600.00", "title": "Aplikacje webowe w Django", "description": "Budowa aplikacji internetowych we frameworku Django."}},
+  {"model": "offer_public.course", "pk": 3, "fields": {"category": 1, "publish": true, "order": 1, "hours": 8, "number": "ZAR/01", "price": "300.00", "title": "Awans zawodowy nauczyciela", "description": "Procedury awansu zawodowego."}},
+  {"model": "offer_public.course", "pk": 4, "fields": {"category": 3, "publish": true, "order": 1, "hours": 12, "number": "PSY/01", "price": "380.00", "title": "Praca z uczniem trudnym", "description": "Metody wychowawcze."}},
+
+  {"model": "api.messagetemplate", "pk": 1, "fields": {"name": "welcome", "content": "<h2>Witaj {imie}!</h2><p>Dziękujemy za rejestrację na szkolenie.</p>"}},
+
+  {"model": "register.registration", "pk": 1, "fields": {"course": 1, "gdpr_consent": true, "status": "new", "created_at": "2026-06-01T09:00:00Z", "first_name": "Jan", "last_name": "Kowalski", "phone": "600100200", "email": "jan.kowalski@example.com"}},
+  {"model": "register.registration", "pk": 2, "fields": {"course": 2, "gdpr_consent": true, "status": "confirmed", "created_at": "2026-06-02T11:30:00Z", "first_name": "Anna", "last_name": "Nowak", "phone": "600300400", "email": "anna.nowak@example.com"}}
+]

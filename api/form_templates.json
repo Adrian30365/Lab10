@@ -1,0 +1,12 @@
+{
+  "registrationForm": {
+    "title": "Formularz rejestracji",
+    "fields": [
+      { "name": "first_name", "label": "Imię", "type": "text", "required": true },
+      { "name": "last_name", "label": "Nazwisko", "type": "text", "required": true },
+      { "name": "email", "label": "E-mail", "type": "email", "required": true },
+      { "name": "phone", "label": "Telefon", "type": "tel", "required": false },
+      { "name": "gdpr_consent", "label": "Zgoda RODO", "type": "checkbox", "required": true }
+    ]
+  }
+}

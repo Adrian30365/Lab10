@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta charset="UTF-8"><title>Panel zarządzania</title></head>
+<body style="font-family: Arial; max-width: 700px; margin: 30px auto;">
+    <h1>Panel zarządzania ofertą</h1>
+    <ul>
+        <li><a href="{% url 'offer_panel:category_list' %}">Lista kategorii</a></li>
+        <li><a href="{% url 'offer_panel:course_list' %}">Lista szkoleń</a></li>
+        <li><a href="{% url 'offer_panel:category_add' %}">Dodaj kategorię</a></li>
+        <li><a href="{% url 'offer_panel:course_add' %}">Dodaj szkolenie</a></li>
+    </ul>
+</body>
+</html>

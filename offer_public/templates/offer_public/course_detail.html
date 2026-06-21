@@ -1,0 +1,11 @@
+{% extends 'offer_public/base.html' %}
+{% block title %}{{ course.title }}{% endblock %}
+{% block content %}
+    <p><a href="{% url 'offer_public:course_list' course.category.id %}">&larr; Powrót</a></p>
+    <h2>{{ course.title }}</h2>
+    <p>Numer: {{ course.number }}</p>
+    <p>Liczba godzin: {{ course.hours }}</p>
+    <p class="price">Cena: {{ course.price }} zł</p>
+    <div>{{ course.description|linebreaks }}</div>
+    <p><a href="/register/?course={{ course.id }}">Zapisz się na to szkolenie</a></p>
+{% endblock %}
